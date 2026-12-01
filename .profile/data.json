@@ -1,0 +1,241 @@
+{
+ "key": "4cb5ee44",
+ "stars": 1,
+ "contributions": 62,
+ "repos": 12,
+ "followers": 17,
+ "languages": [
+  [
+   "JavaScript",
+   2726020
+  ],
+  [
+   "CSS",
+   1347283
+  ],
+  [
+   "TypeScript",
+   905275
+  ],
+  [
+   "HTML",
+   327998
+  ],
+  [
+   "PLpgSQL",
+   137736
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 19,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 21,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 26,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 27,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 28,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 2,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 1,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 1,
+  "longest": 3
+ },
+ "pins": [],
+ "all": [
+  {
+   "name": "Formant",
+   "url": "https://github.com/ashik-exe/Formant",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "studio-showcase",
+   "url": "https://github.com/ashik-exe/studio-showcase",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "pixel-purpose-studio",
+   "url": "https://github.com/ashik-exe/pixel-purpose-studio",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "Project-04-GULMOHOR",
+   "url": "https://github.com/ashik-exe/Project-04-GULMOHOR",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "study-tracker",
+   "url": "https://github.com/ashik-exe/study-tracker",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "ashik-exe-portfolio-showcase",
+   "url": "https://github.com/ashik-exe/ashik-exe-portfolio-showcase",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "careerlyst1",
+   "url": "https://github.com/ashik-exe/careerlyst1",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "CSS",
+   "topics": []
+  },
+  {
+   "name": "career-lyst",
+   "url": "https://github.com/ashik-exe/career-lyst",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "CSS",
+   "topics": []
+  },
+  {
+   "name": "MiniLLM-1000",
+   "url": "https://github.com/ashik-exe/MiniLLM-1000",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "ashik-portfolio",
+   "url": "https://github.com/ashik-exe/ashik-portfolio",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Notecraft",
+   "url": "https://github.com/ashik-exe/Notecraft",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "ashik-exe",
+   "url": "https://github.com/ashik-exe/ashik-exe",
+   "text": "Personal GitHub profile repository.",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  }
+ ]
+}
