@@ -19,5 +19,3 @@
 <a href="https://metawka.github.io/expressive-profile/?from=ashik-exe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="auto" alt="Made with Expressive Profile"></picture></a>
 
 </div>
-<!-- profile-check-1 -->
-<!-- profile-check-2 -->

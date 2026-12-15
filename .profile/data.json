@@ -1,35 +1,31 @@
 {
- "key": "378f3080",
- "stars": 1,
- "contributions": 94,
- "repos": 21,
+ "key": "edaac0ce",
+ "stars": 0,
+ "contributions": 84,
+ "repos": 19,
  "followers": 18,
  "languages": [
   [
    "TypeScript",
-   2763572
+   2764168
   ],
   [
    "JavaScript",
-   2738633
-  ],
-  [
-   "CSS",
-   1517385
+   781068
   ],
   [
    "HTML",
-   327998
+   327569
   ],
   [
-   "PLpgSQL",
-   137736
+   "CSS",
+   160233
   ]
  ],
  "days": [
   [
    {
-    "c": 2,
+    "c": 1,
     "day": 29,
     "today": false
    },
@@ -39,44 +35,44 @@
     "today": false
    },
    {
-    "c": 25,
+    "c": 26,
     "day": 1,
     "today": false
    },
    {
-    "c": 4,
+    "c": 5,
     "day": 2,
     "today": false
    },
    {
-    "c": 1,
+    "c": 0,
     "day": 3,
     "today": false
    },
    {
-    "c": 1,
+    "c": 0,
     "day": 4,
     "today": false
    },
    {
-    "c": 2,
+    "c": 0,
     "day": 5,
     "today": false
    }
   ],
   [
    {
-    "c": 2,
+    "c": 0,
     "day": 6,
     "today": false
    },
    {
-    "c": 2,
+    "c": 0,
     "day": 7,
     "today": false
    },
    {
-    "c": 1,
+    "c": 0,
     "day": 8,
     "today": false
    },
@@ -103,16 +99,20 @@
   ],
   [
    {
-    "c": 3,
+    "c": 0,
     "day": 13,
     "today": false
    },
    {
-    "c": 1,
+    "c": 0,
     "day": 14,
+    "today": false
+   },
+   {
+    "c": 7,
+    "day": 15,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -120,41 +120,23 @@
   ]
  ],
  "streak": {
-  "current": 2,
-  "longest": 8
+  "current": 1,
+  "longest": 3
  },
  "pins": [],
  "all": [
   {
-   "name": "Formant",
-   "url": "https://github.com/ashik-exe/Formant",
-   "text": "",
-   "fork": false,
-   "stars": 1,
-   "language": "JavaScript",
-   "topics": []
-  },
-  {
-   "name": "screenshot-perfect-09",
-   "url": "https://github.com/ashik-exe/screenshot-perfect-09",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "TypeScript",
-   "topics": []
-  },
-  {
-   "name": "screenshot-perfect",
-   "url": "https://github.com/ashik-exe/screenshot-perfect",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "TypeScript",
-   "topics": []
-  },
-  {
    "name": "tontu-formant-demo",
    "url": "https://github.com/ashik-exe/tontu-formant-demo",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "solenne-bay-formant-demo",
+   "url": "https://github.com/ashik-exe/solenne-bay-formant-demo",
    "text": "",
    "fork": false,
    "stars": 0,
@@ -225,8 +207,8 @@
    "topics": []
   },
   {
-   "name": "pixel-purpose-studio",
-   "url": "https://github.com/ashik-exe/pixel-purpose-studio",
+   "name": "gulmohor-resort-website",
+   "url": "https://github.com/ashik-exe/gulmohor-resort-website",
    "text": "",
    "fork": false,
    "stars": 0,
@@ -234,8 +216,26 @@
    "topics": []
   },
   {
-   "name": "Project-04-GULMOHOR",
-   "url": "https://github.com/ashik-exe/Project-04-GULMOHOR",
+   "name": "chuti-nokkhottrobari",
+   "url": "https://github.com/ashik-exe/chuti-nokkhottrobari",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "jol-o-jongoler-kabbo",
+   "url": "https://github.com/ashik-exe/jol-o-jongoler-kabbo",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "kaalmegha-resort",
+   "url": "https://github.com/ashik-exe/kaalmegha-resort",
    "text": "",
    "fork": false,
    "stars": 0,
@@ -261,24 +261,6 @@
    "topics": []
   },
   {
-   "name": "careerlyst1",
-   "url": "https://github.com/ashik-exe/careerlyst1",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "CSS",
-   "topics": []
-  },
-  {
-   "name": "career-lyst",
-   "url": "https://github.com/ashik-exe/career-lyst",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "CSS",
-   "topics": []
-  },
-  {
    "name": "MiniLLM-1000",
    "url": "https://github.com/ashik-exe/MiniLLM-1000",
    "text": "",
@@ -288,8 +270,8 @@
    "topics": []
   },
   {
-   "name": "ashik-portfolio",
-   "url": "https://github.com/ashik-exe/ashik-portfolio",
+   "name": "ashik-artistry",
+   "url": "https://github.com/ashik-exe/ashik-artistry",
    "text": "",
    "fork": false,
    "stars": 0,
