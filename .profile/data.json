@@ -1,7 +1,7 @@
 {
- "key": "edaac0ce",
+ "key": "da03783c",
  "stars": 0,
- "contributions": 84,
+ "contributions": 173,
  "repos": 19,
  "followers": 18,
  "languages": [
@@ -25,12 +25,12 @@
  "days": [
   [
    {
-    "c": 1,
+    "c": 2,
     "day": 29,
     "today": false
    },
    {
-    "c": 0,
+    "c": 1,
     "day": 30,
     "today": false
    },
@@ -40,44 +40,44 @@
     "today": false
    },
    {
-    "c": 5,
+    "c": 9,
     "day": 2,
     "today": false
    },
    {
-    "c": 0,
+    "c": 1,
     "day": 3,
     "today": false
    },
    {
-    "c": 0,
+    "c": 1,
     "day": 4,
     "today": false
    },
    {
-    "c": 0,
+    "c": 2,
     "day": 5,
     "today": false
    }
   ],
   [
    {
-    "c": 0,
+    "c": 15,
     "day": 6,
     "today": false
    },
    {
-    "c": 0,
+    "c": 12,
     "day": 7,
     "today": false
    },
    {
-    "c": 0,
+    "c": 4,
     "day": 8,
     "today": false
    },
    {
-    "c": 0,
+    "c": 13,
     "day": 9,
     "today": false
    },
@@ -99,36 +99,40 @@
   ],
   [
    {
-    "c": 0,
+    "c": 5,
     "day": 13,
     "today": false
    },
    {
-    "c": 0,
+    "c": 1,
     "day": 14,
     "today": false
    },
    {
-    "c": 7,
+    "c": 11,
     "day": 15,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 16,
     "today": true
    },
-   null,
    null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 1,
-  "longest": 3
+  "current": 3,
+  "longest": 11
  },
  "pins": [],
  "all": [
   {
    "name": "tontu-formant-demo",
    "url": "https://github.com/ashik-exe/tontu-formant-demo",
-   "text": "",
+   "text": "Tontu — Handcrafted textile & brand showcase website (Formant Studio demo)",
    "fork": false,
    "stars": 0,
    "language": "TypeScript",
@@ -137,7 +141,7 @@
   {
    "name": "solenne-bay-formant-demo",
    "url": "https://github.com/ashik-exe/solenne-bay-formant-demo",
-   "text": "",
+   "text": "Solenne Bay — Coastal hospitality & resort showcase website (Formant Studio demo)",
    "fork": false,
    "stars": 0,
    "language": "TypeScript",
@@ -146,7 +150,7 @@
   {
    "name": "skiff-design-formant-demo",
    "url": "https://github.com/ashik-exe/skiff-design-formant-demo",
-   "text": "",
+   "text": "Skiff Design — Product & industrial design studio showcase website (Formant Studio demo)",
    "fork": false,
    "stars": 0,
    "language": "TypeScript",
@@ -155,7 +159,7 @@
   {
    "name": "folio-nocturne-formant-demo",
    "url": "https://github.com/ashik-exe/folio-nocturne-formant-demo",
-   "text": "",
+   "text": "Folio Nocturne — Editorial dark-mode portfolio showcase website (Formant Studio demo)",
    "fork": false,
    "stars": 0,
    "language": "TypeScript",
@@ -209,7 +213,7 @@
   {
    "name": "gulmohor-resort-website",
    "url": "https://github.com/ashik-exe/gulmohor-resort-website",
-   "text": "",
+   "text": "Gulmohor Resort & Restaurant — Hospitality and dining showcase website.",
    "fork": false,
    "stars": 0,
    "language": "TypeScript",
@@ -218,7 +222,7 @@
   {
    "name": "chuti-nokkhottrobari",
    "url": "https://github.com/ashik-exe/chuti-nokkhottrobari",
-   "text": "",
+   "text": "Chuti Nokkhottrobari — Water bungalows & day-out resort website in Rajendrapur.",
    "fork": false,
    "stars": 0,
    "language": "TypeScript",
@@ -227,7 +231,7 @@
   {
    "name": "jol-o-jongoler-kabbo",
    "url": "https://github.com/ashik-exe/jol-o-jongoler-kabbo",
-   "text": "",
+   "text": "Jol O Jongoler Kabbo — Eco-resort and nature retreat website in Pubail, Gazipur.",
    "fork": false,
    "stars": 0,
    "language": "TypeScript",
@@ -236,7 +240,7 @@
   {
    "name": "kaalmegha-resort",
    "url": "https://github.com/ashik-exe/kaalmegha-resort",
-   "text": "",
+   "text": "Kaalmegha Resort — Nature retreat and hospitality website built with React & TypeScript.",
    "fork": false,
    "stars": 0,
    "language": "TypeScript",
@@ -245,7 +249,7 @@
   {
    "name": "study-tracker",
    "url": "https://github.com/ashik-exe/study-tracker",
-   "text": "",
+   "text": "Study Tracker — Minimalist web app for tracking study sessions and learning goals.",
    "fork": false,
    "stars": 0,
    "language": "JavaScript",
@@ -254,7 +258,7 @@
   {
    "name": "ashik-exe-portfolio-showcase",
    "url": "https://github.com/ashik-exe/ashik-exe-portfolio-showcase",
-   "text": "",
+   "text": "Curated showcase repository for Ashikur Rahman's portfolio projects.",
    "fork": false,
    "stars": 0,
    "language": null,
@@ -263,7 +267,7 @@
   {
    "name": "MiniLLM-1000",
    "url": "https://github.com/ashik-exe/MiniLLM-1000",
-   "text": "",
+   "text": "MiniLLM-1000 — Lightweight language model experiment and exploration.",
    "fork": false,
    "stars": 0,
    "language": null,
@@ -272,7 +276,7 @@
   {
    "name": "ashik-artistry",
    "url": "https://github.com/ashik-exe/ashik-artistry",
-   "text": "",
+   "text": "Ashik Artistry — Thumbnail designer and visual creative portfolio.",
    "fork": false,
    "stars": 0,
    "language": "JavaScript",
@@ -281,7 +285,7 @@
   {
    "name": "Notecraft",
    "url": "https://github.com/ashik-exe/Notecraft",
-   "text": "",
+   "text": "Notecraft — Clean HTML/CSS note-taking and writing web interface.",
    "fork": false,
    "stars": 0,
    "language": "HTML",
