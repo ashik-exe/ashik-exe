@@ -1,5 +1,5 @@
 {
- "key": "da03783c",
+ "key": "e9e704fa",
  "stars": 0,
  "contributions": 173,
  "repos": 19,
@@ -116,15 +116,19 @@
    {
     "c": 0,
     "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
     "today": true
    },
-   null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 3,
+  "current": 0,
   "longest": 11
  },
  "pins": [],
