@@ -1,7 +1,7 @@
 {
- "key": "af457fca",
+ "key": "f0242c47",
  "stars": 0,
- "contributions": 176,
+ "contributions": 179,
  "repos": 20,
  "followers": 18,
  "languages": [
@@ -101,9 +101,13 @@
    {
     "c": 2,
     "day": 20,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 21,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -112,7 +116,7 @@
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 11
  },
  "pins": [],
